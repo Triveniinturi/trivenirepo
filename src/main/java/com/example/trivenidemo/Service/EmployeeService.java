@@ -61,7 +61,12 @@ public class EmployeeService {
 
         }
 
-
+        public Employee patchUpdate(Long id, String name){
+            Employee employee = getEmployeeById(id);
+            employee.setName(name);
+            Employee emp = repository.save(employee);
+            return emp;
+        }
 
 
         public void deleteEmployee(Long id){
