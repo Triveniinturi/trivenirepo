@@ -67,6 +67,12 @@ public class EmployeeController {
 
         }
 
+        //Patch update
+        @PatchMapping("/{id}/{name}")
+            public Employee patchUpdate(@PathVariable Long id, @PathVariable String name){
+                return service.patchUpdate(id,name);
+            }
+
 
 
 
